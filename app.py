@@ -43,7 +43,7 @@ def load_summary():
             campaign_id,
             cost_inr,
             platform
-        FROM read_csv_auto('ad_clicks.csv')
+        FROM read_parquet('ad_clicks.parqet")
     """).df()
 
     impressions = con.execute("""
