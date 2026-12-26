@@ -30,7 +30,7 @@ def load_summary():
             payment_method,
             items_value_inr,
             status
-        FROM read_csv_auto('orders.csv')
+        FROM read_parquet('orders.parquet')
     """).df()
 
     clicks = con.execute("""
