@@ -43,7 +43,7 @@ def load_summary():
             campaign_id,
             cost_inr,
             platform
-        FROM read_parquet('ad_clicks.parquet)
+        FROM read_parquet('ad_clicks.parquet')
     """).df()
 
     impressions = con.execute("""
